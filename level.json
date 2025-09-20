@@ -1,0 +1,32 @@
+{
+  "levelName": "Fase Teste 1",
+  "objects": [
+    {
+      "type": "platform",
+      "position": { "x": 0, "y": -4 },
+      "scale": { "x": 10, "y": 1 }
+    },
+    {
+      "type": "platform",
+      "position": { "x": 5, "y": -1 },
+      "scale": { "x": 3, "y": 0.5 }
+    },
+    {
+      "type": "platform",
+      "position": { "x": -5, "y": 1 },
+      "scale": { "x": 3, "y": 0.5 }
+    },
+    {
+      "type": "coin",
+      "position": { "x": 5, "y": 0 }
+    },
+    {
+      "type": "coin",
+      "position": { "x": -5, "y": 2 }
+    },
+    {
+      "type": "coin",
+      "position": { "x": 0, "y": 3 }
+    }
+  ]
+}
